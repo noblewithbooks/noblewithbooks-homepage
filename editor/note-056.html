@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>‘명륜동 시대’를 생각하며 · 편집자 노트</title>
+  <link rel="stylesheet" href="../style.css?v=stable" />
+
+  <style>
+    :root {
+      --vision-ink: rgba(18,28,48,0.96);
+      --vision-muted: rgba(18,28,48,0.68);
+      --vision-accent: rgba(58,110,180,0.95);
+      --vision-line: rgba(18,28,48,0.18);
+      --vision-paper: rgba(245,248,255,0.6);
+    }
+
+    .vision-note {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 70px;
+      color: var(--vision-ink);
+    }
+
+    .vision-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--vision-line);
+      padding-bottom: 14px;
+      margin-bottom: 36px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--vision-muted);
+    }
+
+    .vision-hero h1 {
+      font-size: clamp(32px,4.8vw,54px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .vision-hero h1 span {
+      color: var(--vision-accent);
+    }
+
+    .vision-lead {
+      font-size: 18px;
+      line-height: 1.95;
+      color: var(--vision-muted);
+      max-width: 70ch;
+      margin-bottom: 48px;
+    }
+
+    .vision-photo {
+      margin: 0 0 34px;
+    }
+
+    .vision-photo img {
+      display: block;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(18,28,48,0.18);
+    }
+
+    .vision-photo figcaption {
+      max-width: 760px;
+      margin: 14px auto 0;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--vision-muted);
+      text-align: center;
+    }
+
+    .vision-body {
+      font-size: 16px;
+      line-height: 2.0;
+    }
+
+    .vision-body p {
+      margin: 0 0 22px;
+    }
+
+    .vision-section {
+      margin: 64px 0 36px;
+    }
+
+    .vision-section h3 {
+      font-size: 21px;
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
+      padding-left: 14px;
+      border-left: 4px solid var(--vision-accent);
+    }
+
+    .vision-declare {
+      margin: 70px 0;
+      padding: 36px 28px;
+      background: var(--vision-paper);
+      border-radius: 26px;
+      text-align: center;
+      font-size: 20px;
+      line-height: 1.9;
+    }
+
+    .vision-sign {
+      margin-top: 64px;
+      padding-top: 20px;
+      border-top: 1px solid var(--vision-line);
+      font-size: 13px;
+      line-height: 1.9;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav {
+      margin-top: 18px;
+      font-size: 13px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--vision-line);
+      color: inherit;
+      padding-bottom: 2px;
+    }
+
+    .vision-nav a:hover {
+      border-bottom-color: var(--vision-ink);
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1>
+        <a class="brandlink" href="../index.html">Noblewithbooks</a>
+      </h1>
+      <p class="tagline">편집자 노트</p>
+      <p class="subtag">(Étoile Bleue Créations · 푸른별창작소)</p>
+    </div>
+
+    <nav class="nav nav--toggle" aria-label="Primary">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="btn-space" href="../index.html">
+          <span class="ico"></span>Home
+        </a>
+        <a class="btn-space" href="../about.html">
+          <span class="ico"></span>About
+        </a>
+        <a class="btn-space" href="../publishing-consulting.html">
+          <span class="ico"></span>출판 컨설팅
+        </a>
+        <a class="btn-space" href="../contact.html">
+          <span class="ico"></span>Contact
+        </a>
+        <a class="btn-space" href="../notice.html">
+          <span class="ico"></span>공지사항
+        </a>
+        <a class="btn-space" href="../editor.html" aria-current="page">
+          <span class="ico"></span>편집자 노트
+        </a>
+        <a class="btn-space" href="../books/">
+          <span class="ico"></span>책 소개
+        </a>
+        <a class="btn-space" href="../ebooks.html">
+          <span class="ico"></span>전자책
+        </a>
+        <a class="btn-space" href="../audiobook-gallery.html">
+          <span class="ico"></span>오디오북 갤러리
+        </a>
+        <a class="btn-space" href="../selected.html">
+          <span class="ico"></span>KPIPA Edition
+        </a>
+        <a class="btn-space" href="../rights.html">
+          <span class="ico"></span>Rights &amp; Catalog
+        </a>
+        <a class="btn-space" href="../honors.html">
+          <span class="ico"></span>Honors
+        </a>
+        <a class="btn-space" href="../press.html">
+          <span class="ico"></span>언론의 시선
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+
+
+<main class="vision-note">
+
+  <div class="vision-top">
+    <div>EDITOR’S NOTE · CINEMA &amp; FILM AESTHETICS</div>
+    <time datetime="2026-11-16">2026.11.16</time>
+  </div>
+
+  <section class="vision-hero" aria-labelledby="note-title">
+    <h1 id="note-title">
+      <span>광교를 떠나기 아쉬운 세 가지</span>
+    </h1>
+
+    <p class="vision-lead">
+      어제는 일요일이었다.
+      거품목욕을 하려고 욕조에 물을 받다가 문득 생각했다.
+      광교를 떠나면 뭐가 제일 아쉬울까.
+      막상 세어 보니 욕조와 장 보는 곳,
+      그리고 걸어서 오 분이면 닿는 극장이었다.
+    </p>
+  </section>
+
+  <section class="vision-body" aria-label="편집자 노트 본문">
+
+    <p>
+      첫째는 거품목욕이다.
+      일요일에 욕조에 물을 받아 놓고
+      느긋하게 몸을 담그는 시간이 좋았다.
+      명륜동으로 이사하면 이 재미는 한동안 접어 둬야 한다.
+      파리에 가서도 당분간 욕조 있는 집에 살기는 어려울 테니,
+      서울에서 미리 적응하는 셈 치기로 했다.
+      서울에 살면서 누리고 싶은 게 더 많으니
+      이 정도는 기꺼이 감수할 수 있다.
+      이사하기 전까지는 일요일마다 욕조에 물을 받아야겠다.
+    </p>
+
+    <p>
+      둘째는 로컬푸드 매장이다.
+      도청이 광교로 옮겨 오면서 동네에 로컬푸드 매장이 생겼다.
+      싱싱한 채소와 과일, 고기를 골라 와 요리하다 보면
+      가끔 《나는 자연인이다》가 생각났다.
+      내가 밭에 나가 직접 딴 채소는 아니어도,
+      싱싱한 걸 눈앞에 두고 그날 저녁 메뉴를 정하는 재미가 있었다.
+      명륜동에 가면 그 근처 시장을 하나씩 돌아봐야겠다.
+      몇 번 장을 보다 보면 나도 단골 가게가 생기겠지.
+    </p>
+
+    <p>
+      셋째는 걸어서 오 분이면 닿는 롯데시네마다.
+      집 근처에서 독립영화를 오천 원에 볼 수 있었다.
+      영화 시작 시간이 다 돼서야 집을 나서도 되는 극장이라니.
+      이건 좀 많이 아쉽다.
+    </p>
+
+    <p>
+      명륜동에 살면 광화문 씨네큐브까지 걸어갈 수 있다.
+      영화 한 편 보러 서울 한복판을 산보하듯 걷는 것도
+      내겐 즐거운 일이다.
+      씨네큐브는 예전부터 다니던 극장이라 애정이 가고,
+      내가 보고 싶은 프랑스 영화도 더 자주 걸린다.
+    </p>
+
+    <p>
+      이렇게 적고 보니 서울에 가서 하고 싶은 일이 하나 생겼다.
+      보고 싶은 프랑스 영화가 걸린 날,
+      명륜동 집에서 조금 일찍 나와
+      씨네큐브까지 천천히 걸어가는 일이다.
+    </p>
+
+  </section>
+
+  <footer class="editor-footer">
+    <div class="note-sign">
+      — Noblewithbooks · Étoile Bleue Créations · Editor’s Note · Digital Magazine Platform
+    </div>
+
+    <div class="note-nav">
+      <a href="../editor.html">← 편집자 노트 목록</a>
+      <a href="../index.html">Home</a>
+    </div>
+  </footer>
+
+</main>
+<script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var links = document.getElementById('navLinks');
+
+  if (!btn || !links) return;
+
+  btn.addEventListener('click', function () {
+    var isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+    btn.setAttribute('aria-expanded', String(!isOpen));
+    links.classList.toggle('is-open', !isOpen);
+  });
+})();
+</script>
+
+</body>
+</html>
