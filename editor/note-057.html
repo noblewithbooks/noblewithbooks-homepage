@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>‘명륜동 시대’를 생각하며 · 편집자 노트</title>
+  <link rel="stylesheet" href="../style.css?v=stable" />
+
+  <style>
+    :root {
+      --vision-ink: rgba(18,28,48,0.96);
+      --vision-muted: rgba(18,28,48,0.68);
+      --vision-accent: rgba(58,110,180,0.95);
+      --vision-line: rgba(18,28,48,0.18);
+      --vision-paper: rgba(245,248,255,0.6);
+    }
+
+    .vision-note {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 70px;
+      color: var(--vision-ink);
+    }
+
+    .vision-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--vision-line);
+      padding-bottom: 14px;
+      margin-bottom: 36px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--vision-muted);
+    }
+
+    .vision-hero h1 {
+      font-size: clamp(32px,4.8vw,54px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .vision-hero h1 span {
+      color: var(--vision-accent);
+    }
+
+    .vision-lead {
+      font-size: 18px;
+      line-height: 1.95;
+      color: var(--vision-muted);
+      max-width: 70ch;
+      margin-bottom: 48px;
+    }
+
+    .vision-photo {
+      margin: 0 0 34px;
+    }
+
+    .vision-photo img {
+      display: block;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(18,28,48,0.18);
+    }
+
+    .vision-photo figcaption {
+      max-width: 760px;
+      margin: 14px auto 0;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--vision-muted);
+      text-align: center;
+    }
+
+    .vision-body {
+      font-size: 16px;
+      line-height: 2.0;
+    }
+
+    .vision-body p {
+      margin: 0 0 22px;
+    }
+
+    .vision-section {
+      margin: 64px 0 36px;
+    }
+
+    .vision-section h3 {
+      font-size: 21px;
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
+      padding-left: 14px;
+      border-left: 4px solid var(--vision-accent);
+    }
+
+    .vision-declare {
+      margin: 70px 0;
+      padding: 36px 28px;
+      background: var(--vision-paper);
+      border-radius: 26px;
+      text-align: center;
+      font-size: 20px;
+      line-height: 1.9;
+    }
+
+    .vision-sign {
+      margin-top: 64px;
+      padding-top: 20px;
+      border-top: 1px solid var(--vision-line);
+      font-size: 13px;
+      line-height: 1.9;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav {
+      margin-top: 18px;
+      font-size: 13px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--vision-line);
+      color: inherit;
+      padding-bottom: 2px;
+    }
+
+    .vision-nav a:hover {
+      border-bottom-color: var(--vision-ink);
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1>
+        <a class="brandlink" href="../index.html">Noblewithbooks</a>
+      </h1>
+      <p class="tagline">편집자 노트</p>
+      <p class="subtag">(Étoile Bleue Créations · 푸른별창작소)</p>
+    </div>
+
+    <nav class="nav nav--toggle" aria-label="Primary">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="btn-space" href="../index.html">
+          <span class="ico"></span>Home
+        </a>
+        <a class="btn-space" href="../about.html">
+          <span class="ico"></span>About
+        </a>
+        <a class="btn-space" href="../publishing-consulting.html">
+          <span class="ico"></span>출판 컨설팅
+        </a>
+        <a class="btn-space" href="../contact.html">
+          <span class="ico"></span>Contact
+        </a>
+        <a class="btn-space" href="../notice.html">
+          <span class="ico"></span>공지사항
+        </a>
+        <a class="btn-space" href="../editor.html" aria-current="page">
+          <span class="ico"></span>편집자 노트
+        </a>
+        <a class="btn-space" href="../books/">
+          <span class="ico"></span>책 소개
+        </a>
+        <a class="btn-space" href="../ebooks.html">
+          <span class="ico"></span>전자책
+        </a>
+        <a class="btn-space" href="../audiobook-gallery.html">
+          <span class="ico"></span>오디오북 갤러리
+        </a>
+        <a class="btn-space" href="../selected.html">
+          <span class="ico"></span>KPIPA Edition
+        </a>
+        <a class="btn-space" href="../rights.html">
+          <span class="ico"></span>Rights &amp; Catalog
+        </a>
+        <a class="btn-space" href="../honors.html">
+          <span class="ico"></span>Honors
+        </a>
+        <a class="btn-space" href="../press.html">
+          <span class="ico"></span>언론의 시선
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+
+<main class="vision-note">
+
+  <div class="vision-top">
+    <div>EDITOR’S NOTE · CINEMA &amp; FILM AESTHETICS</div>
+    <time datetime="2026-11-23">2026.11.23</time>
+  </div>
+
+  <section class="vision-hero" aria-labelledby="note-title">
+    <h1 id="note-title">
+      <span>돌아온 사람은 정말 돌아온 걸까 — 영화 《아사코》</span>
+    </h1>
+
+    <p class="vision-lead">
+      나는 요즘 일본 영화에 유럽 영화만큼 끌리지는 않는다.
+      그래도 고레에다 히로카즈와 하마구치 류스케의 영화가 눈에 띄면 꼭 본다.
+      《그렇게 아버지가 된다》를 만든 고레에다의 영화는 국내에 들어온 작품을 거의 다 찾아봤고,
+      하마구치의 영화는 《열정》, 《우연과 상상》, 《드라이브 마이 카》를 봤다.
+      이번에 본 《아사코》는 감독 이름을 확인하기 전부터 어쩐지 줄거리가 마음에 걸렸다.
+      사라진 첫사랑과 똑같은 얼굴을 한 남자를 다시 만난다니.
+      결국 극장까지 보러 갔다.
+    </p>
+  </section>
+
+  <section class="vision-body" aria-label="편집자 노트 본문">
+
+    <p>
+      과연 우리는 누구를 사랑하는 걸까. 그 사람? 그 사람의 무엇?
+      첫사랑 바쿠가 사라진 뒤, 아사코는 그와 똑같이 생긴 료헤이를 만나 사랑에 빠진다.
+      료헤이는 아사코와 함께 살고, 고양이를 키우고, 앞으로의 일을 의논하는 사람이다.
+      그렇게 몇 해를 함께 보냈는데, 바쿠가 다시 나타나자
+      아사코는 료헤이가 보는 앞에서 바쿠를 따라간다.
+    </p>
+
+    <p>
+      영화를 보고 나서 나는 아사코보다 료헤이가 먼저 걱정됐다.
+      아사코를 옆에 태우고 그렇게 열심히 운전하던 사람이 자꾸 생각났다.
+      그때 료헤이는 그저 둘이 함께 집으로 돌아간다고 생각했을 것이다.
+      그 평범한 날들을 다 보내고도,
+      어느 날 아사코가 자기와 똑같은 얼굴을 한 사람을 따라 떠나는 걸 봐야 했다.
+      아사코가 다시 돌아왔을 때 료헤이는 얼마나 불안했을까.
+      옆에 있는 사람이 언제든 다시 떠날 수 있다는 걸 한 번 보고 나면,
+      그다음부터는 평범한 하루를 보내는 일도 전과 같을 수 없을 텐데.
+      그게 참 짠했다.
+    </p>
+
+    <p>
+      현실이라면 어땠을까.
+      좀 속되게 말하면, 아사코도 바쿠와는 현실적으로 급이 안 맞는다고 느낀 게 아닐까.
+      바쿠에게는 훌쩍 떠나는 게 자연스러울지 몰라도,
+      아사코는 그가 또 언제 떠날지 모르는 채 살아야 한다.
+      료헤이 곁에는 둘이 이미 만들어 놓은 일상이 있다.
+      아사코도 바쿠를 따라가 보고서야 자기가 그 일상을 얼마나 필요로 하는지 알았을 수 있다.
+      그런데 그 일상이 그리웠다는 것과 료헤이가 그리웠다는 건 어디까지 같은 말일까.
+    </p>
+
+    <p>
+      바쿠를 따라 나설 때 아사코가 자기 마음에 솔직했다고 한다면,
+      료헤이에게 돌아갈 때도 그랬을 것이다.
+      사람의 마음이 한 번쯤 서로 다른 두 방향으로 진심일 수는 있으니까.
+      그런데 내내 운전대를 잡고 있던 료헤이는 이제 그 두 번의 선택을 다 기억하며 살아야 한다.
+      아사코는 돌아왔다. 료헤이도 다시 그녀를 옆자리에 태울 수 있을 것이다.
+      그때 료헤이는 여전히 앞을 보며 운전하겠지만,
+      나는 그가 한 번쯤 옆자리를 돌아볼 것 같다.
+    </p>
+
+  </section>
+
+  <footer class="editor-footer">
+    <div class="note-sign">
+      — Noblewithbooks · Étoile Bleue Créations · Editor’s Note · Digital Magazine Platform
+    </div>
+
+    <div class="note-nav">
+      <a href="../editor.html">← 편집자 노트 목록</a>
+      <a href="../index.html">Home</a>
+    </div>
+  </footer>
+
+</main>
+<script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var links = document.getElementById('navLinks');
+
+  if (!btn || !links) return;
+
+  btn.addEventListener('click', function () {
+    var isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+    btn.setAttribute('aria-expanded', String(!isOpen));
+    links.classList.toggle('is-open', !isOpen);
+  });
+})();
+</script>
+
+</body>
+</html>
