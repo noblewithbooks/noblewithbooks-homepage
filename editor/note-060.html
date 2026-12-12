@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>〈시그널〉 1과 2, 연출력의 차이 · 편집자 노트</title>
+  <link rel="stylesheet" href="../style.css?v=stable" />
+
+  <style>
+    :root {
+      --vision-ink: rgba(18,28,48,0.96);
+      --vision-muted: rgba(18,28,48,0.68);
+      --vision-accent: rgba(58,110,180,0.95);
+      --vision-line: rgba(18,28,48,0.18);
+      --vision-paper: rgba(245,248,255,0.6);
+    }
+
+    .vision-note {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 70px;
+      color: var(--vision-ink);
+    }
+
+    .vision-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--vision-line);
+      padding-bottom: 14px;
+      margin-bottom: 36px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--vision-muted);
+    }
+
+    .vision-hero h1 {
+      font-size: clamp(32px,4.8vw,54px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .vision-hero h1 span {
+      color: var(--vision-accent);
+    }
+
+    .vision-lead {
+      font-size: 18px;
+      line-height: 1.95;
+      color: var(--vision-muted);
+      max-width: 70ch;
+      margin-bottom: 48px;
+    }
+
+    .vision-photo {
+      margin: 0 0 34px;
+    }
+
+    .vision-photo img {
+      display: block;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(18,28,48,0.18);
+    }
+
+    .vision-photo figcaption {
+      max-width: 760px;
+      margin: 14px auto 0;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--vision-muted);
+      text-align: center;
+    }
+
+    .vision-body {
+      font-size: 16px;
+      line-height: 2.0;
+    }
+
+    .vision-body p {
+      margin: 0 0 22px;
+    }
+
+    .vision-section {
+      margin: 64px 0 36px;
+    }
+
+    .vision-section h3 {
+      font-size: 21px;
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
+      padding-left: 14px;
+      border-left: 4px solid var(--vision-accent);
+    }
+
+    .vision-declare {
+      margin: 70px 0;
+      padding: 36px 28px;
+      background: var(--vision-paper);
+      border-radius: 26px;
+      text-align: center;
+      font-size: 20px;
+      line-height: 1.9;
+    }
+
+    .vision-sign {
+      margin-top: 64px;
+      padding-top: 20px;
+      border-top: 1px solid var(--vision-line);
+      font-size: 13px;
+      line-height: 1.9;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav {
+      margin-top: 18px;
+      font-size: 13px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      color: var(--vision-muted);
+    }
+
+    .vision-nav a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--vision-line);
+      color: inherit;
+      padding-bottom: 2px;
+    }
+
+    .vision-nav a:hover {
+      border-bottom-color: var(--vision-ink);
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1>
+        <a class="brandlink" href="../index.html">Noblewithbooks</a>
+      </h1>
+      <p class="tagline">편집자 노트</p>
+      <p class="subtag">(Étoile Bleue Créations · 푸른별창작소)</p>
+    </div>
+
+    <nav class="nav nav--toggle" aria-label="Primary">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="btn-space" href="../index.html">
+          <span class="ico"></span>Home
+        </a>
+        <a class="btn-space" href="../about.html">
+          <span class="ico"></span>About
+        </a>
+        <a class="btn-space" href="../publishing-consulting.html">
+          <span class="ico"></span>출판 컨설팅
+        </a>
+        <a class="btn-space" href="../contact.html">
+          <span class="ico"></span>Contact
+        </a>
+        <a class="btn-space" href="../notice.html">
+          <span class="ico"></span>공지사항
+        </a>
+        <a class="btn-space" href="../editor.html" aria-current="page">
+          <span class="ico"></span>편집자 노트
+        </a>
+        <a class="btn-space" href="../books/">
+          <span class="ico"></span>책 소개
+        </a>
+        <a class="btn-space" href="../ebooks.html">
+          <span class="ico"></span>전자책
+        </a>
+        <a class="btn-space" href="../audiobook-gallery.html">
+          <span class="ico"></span>오디오북 갤러리
+        </a>
+        <a class="btn-space" href="../selected.html">
+          <span class="ico"></span>KPIPA Edition
+        </a>
+        <a class="btn-space" href="../rights.html">
+          <span class="ico"></span>Rights &amp; Catalog
+        </a>
+        <a class="btn-space" href="../honors.html">
+          <span class="ico"></span>Honors
+        </a>
+        <a class="btn-space" href="../press.html">
+          <span class="ico"></span>언론의 시선
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+
+<main class="vision-note">
+
+  <div class="vision-top">
+    <div>EDITOR’S NOTE | CHRONIQUE CINÉMATOGRAPHIQUE</div>
+    <time datetime="2026-12-14">2026.12.14</time>
+  </div>
+
+  <section class="vision-hero" aria-labelledby="note-title">
+
+    <h1 id="note-title">
+      <span>〈시그널〉 1과 2, 연출력의 차이</span>
+    </h1>
+
+    <p lang="fr" class="vision-title-fr"
+       style="font-size: 1.3em; font-weight: 400; margin: 0.5em 0 1.5em;">
+      Signal, saisons 1 et 2 : l'art de la mise en scène
+    </p>
+
+    <p lang="fr" class="vision-lead vision-lead-fr"
+       style="font-style: italic; line-height: 1.85;">
+      La comparaison des deux saisons de <em>Signal</em>
+      invite à réfléchir au rôle déterminant de la mise en scène
+      dans la création audiovisuelle.
+      Malgré la continuité de l'univers narratif, des personnages
+      et du travail de la scénariste, le changement de réalisateur
+      semble modifier profondément le rythme, la tension dramatique
+      et l'atmosphère de l'œuvre.
+      À l'instar de l'écriture littéraire, le langage audiovisuel
+      porte la marque d'une sensibilité singulière :
+      celle du regard de son créateur.
+    </p>
+
+    <p class="vision-lead">
+      같은 작가와 주요 등장인물, 같은 세계관을 공유하는
+      〈시그널〉의 두 시즌은 연출자의 존재가 영상 콘텐츠에
+      얼마나 큰 영향을 미치는지를 생각하게 한다.
+      문학에 작가의 문체가 있듯이 영상에도 연출자의
+      고유한 문체가 존재하는 것은 아닐까.
+    </p>
+
+  </section>
+
+  <section class="vision-body" aria-label="편집자 노트 본문">
+
+    <h3>10년 전의 작품이 더 재미있는 이유</h3>
+
+    <p>
+      최근 드라마 〈두번째 시그널〉을 보다가
+      뒤늦게 〈시그널〉 시즌 1을 찾아보게 되었다.
+      그런데 이상하게도 10년 전에 만들어진 시즌 1이
+      훨씬 더 재미있었다.
+      영상 기술은 그동안 발전했을 텐데,
+      왜 오히려 10년 전의 작품에 더 몰입하게 되는 것일까.
+    </p>
+
+    <p>
+      두 시즌 모두 김은희 작가가 집필에 참여한 작품이고,
+      주요 등장인물과 그 인물을 연기하는 배우들도 같다.
+      그런데 작품에서 풍기는 분위기가 사뭇 달랐다.
+      시즌 2에서는 극의 분위기가 한층 무거워졌고,
+      시즌 1에서 느꼈던 특유의 긴장감과 흡인력은
+      상대적으로 덜 느껴졌다.
+    </p>
+
+    <h3>연출자가 달라지면 작품도 달라진다</h3>
+
+    <p>
+      궁금해서 연출자를 찾아보았다.
+      역시 다른 사람이었다.
+      시즌 1은 김원석 감독이, 시즌 2는 안태진 감독이
+      연출했다.
+    </p>
+
+    <p>
+      김원석 감독의 필모그래피를 살펴보니
+      〈미생〉, 〈나의 아저씨〉, 〈폭싹 속았수다〉 등이
+      눈에 들어왔다.
+      대중적으로 좋은 평가를 받은 이 작품들의
+      공통분모에 한 사람의 연출자가 있었던 것이다.
+    </p>
+
+    <p>
+      그렇다면 우리가 흔히 말하는 연출력이란
+      과연 무엇일까.
+    </p>
+
+    <p>
+      카메라의 앵글이나 영상의 색감,
+      음악을 삽입하는 타이밍,
+      장면과 장면을 연결하는 편집의 기술만을
+      의미하는 것일까.
+      배우가 대사를 내뱉기 직전의 침묵이나
+      대사가 끝난 뒤에 남는 여운,
+      그 짧은 순간을 어떻게 처리하느냐에 따라서도
+      작품의 결은 달라질 수 있다.
+    </p>
+
+    <h3>영상에도 문체가 있다</h3>
+
+    <p>
+      영상에도 문체가 있는 셈이다.
+    </p>
+
+    <p>
+      똑같은 단어를 사용하더라도 작가에 따라
+      문장의 리듬과 색깔이 달라지듯,
+      같은 인물과 서사적 설정을 가지고도 연출자에 따라
+      전혀 다른 느낌의 영상이 탄생한다.
+    </p>
+
+    <p>
+      출판 편집자로서도 흥미로운 지점이다.
+      하나의 원고가 어떤 편집자의 손을 거치느냐에 따라
+      서로 다른 느낌의 책으로 탄생하듯,
+      하나의 극본 역시 연출자의 미적 감각과 해석을 거쳐
+      비로소 영상이라는 작품으로 탄생한다.
+    </p>
+
+    <h3>연출자의 고유한 감각</h3>
+
+    <p>
+      아직 시즌 2의 초반부만을 접한 시점에서
+      두 감독의 연출력을 단정적으로 평가할 수는 없다.
+      장르적 지향점 자체가 달라졌을 수도 있다.
+    </p>
+
+    <p>
+      그러나 연출자가 바뀌었다는 사실을 알기도 전에
+      시청자가 먼저 그 차이를 감지할 수 있다는 것은
+      흥미롭다.
+      연출자의 개성이 작품 곳곳에 얼마나 깊숙이
+      스며드는지를 보여 주기 때문이다.
+    </p>
+
+    <h3>우리는 영상에서 무엇을 보는가</h3>
+
+    <p>
+      우리는 영화를 보거나 드라마를 볼 때
+      과연 무엇을 보고 있는 것일까.
+    </p>
+
+    <p>
+      작가가 만들어 낸 이야기를 보고 있는 것일까,
+      배우가 구현하는 인물을 보고 있는 것일까,
+      아니면 그 모든 것을 바라보는 연출자의
+      시선을 보고 있는 것일까.
+    </p>
+
+    <p>
+      어쩌면 영상예술을 감상한다는 것은
+      한 인간이 세상을 바라보는 방식,
+      그 고유한 시선을 경험하는 일인지도 모른다.
+    </p>
+
+  </section>
+
+  <footer class="editor-footer">
+
+    <div class="note-sign">
+      — Noblewithbooks · Étoile Bleue Créations · Editor’s Note · Digital Magazine Platform
+    </div>
+
+    <div class="note-nav">
+      <a href="../editor.html">← 편집자 노트 목록</a>
+      <a href="../index.html">Home</a>
+    </div>
+
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var links = document.getElementById('navLinks');
+
+  if (!btn || !links) return;
+
+  btn.addEventListener('click', function () {
+    var isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+    btn.setAttribute('aria-expanded', String(!isOpen));
+    links.classList.toggle('is-open', !isOpen);
+  });
+})();
+</script>
+
+</body>
+</html>
